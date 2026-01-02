@@ -1,3 +1,3 @@
-export const STORE_ID = '348938cf-a215-4d3d-b167-e783b01c0dc5'
+export const STORE_ID = '8e51c2e4-8395-4409-a31e-b6dcb8f00372'
 export const STRIPE_PUBLISHABLE_KEY = 'pk_live_51Rk9SNP66p9BDoW4lgxDnuqvNZYEaL400FCX0GStvuaslkEMBZNRqln5M5bDcBSBmFmR7hlY0pDcA4u4VIi8CRIg00KkqRzlVs'
 export const LOVIVO_STRIPE_ACCOUNT_ID = 'acct_1Rk9SNP66p9BDoW4'
